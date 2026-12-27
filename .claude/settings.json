@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "code-simplifier@anthropic-plugin-directory": true,
+    "document-skills@anthropic-agent-skills": true
+  }
+}
