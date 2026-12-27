@@ -13,6 +13,7 @@
 - 27 December 2026: "Assign shares" is now a dropdown and a quantity, and shares can be moved between goals (mockup and `specs/goals.md`).
 - 27 December 2026: In the mockup, "Add holding" now records the first purchase (quantity, date, price paid), and the Portfolio table's columns can be rearranged. `specs/portfolio.md` now covers both.
 - 27 December 2026: In the mockup, "Add holding" fills in the name and latest price when a symbol is entered, using invented sample prices (also in `specs/portfolio.md`).
+- 27 December 2026: Wrote the implementation plan in `docs/plan.md` (phases, token estimates, risks, tests).
 
 ## Next
 
