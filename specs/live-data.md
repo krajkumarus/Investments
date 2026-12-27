@@ -29,6 +29,7 @@ Keep prices, dividends, splits, exchange rates and news up to date, without ever
 | News | `yfinance` | Daily |
 | Price history | `yfinance` | When a holding is added, an earlier transaction is entered, or a split is found |
 
+- Price history goes back 5 years, or to the earliest transaction if that is older. US goals use it to work out their yearly rate (see `goals.md`).
 - Prices are fetched in batches of up to 50 symbols, with a 2 second pause between batches.
 - Dividends and news are fetched one holding at a time, with a 1 second pause. For 200 holdings, that is a few minutes in the background.
 - A failed request is tried 3 times, waiting longer each time. If the source says there are too many requests, the job stops and waits an hour.

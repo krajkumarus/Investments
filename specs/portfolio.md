@@ -11,8 +11,8 @@ Keep every holding in one place, grouped by portfolio, with accurate cost and ga
 ### Portfolios and holdings
 
 - **PORT-1** Add, edit and delete portfolios.
-- **PORT-2** Add, edit and delete holdings. Each belongs to one portfolio.
-- **PORT-3** List holdings grouped by portfolio, with a total for each group and overall. Columns: name and symbol, quantity, price, cost basis, market value, day's gain, day's gain %, unrealized gain, unrealized gain %, realized gain, realized gain %.
+- **PORT-2** Add, edit and delete holdings. Each belongs to one portfolio. Adding a holding also records its first buy: quantity, date of purchase and price paid per share.
+- **PORT-3** List holdings grouped by portfolio, with a total for each group and overall. Columns: name and symbol, quantity, price, cost basis, market value, day's gain, day's gain %, unrealized gain, unrealized gain %, realized gain, realized gain %. Columns other than name and symbol can be rearranged, by dragging a heading or with Alt and the left or right arrow. One order applies to every portfolio, is kept after a refresh and a restart, and can be reset.
 
 ### Transactions
 
@@ -60,8 +60,10 @@ US Growth                       Value      Day        Unrealized   Realized
 
 - A holding is unique by symbol and market. An Indian share bought on both NSE and BSE is one holding, with one exchange as its price source.
 - Market sets currency: US holdings use USD, Indian holdings use INR. Market can't be changed once there are transactions.
-- When adding a holding online, the app looks up the symbol and fills in the name, exchange and type. Offline, they are typed in.
+- When adding a holding online, the app looks up the symbol and market as soon as they are entered, and fills in the name, exchange, type and latest price. They can be changed. Offline, or if nothing is found, a message says so and they are typed in.
 - The sell form starts with the oldest lots chosen. This is only a starting point.
+- The first buy entered with a new holding is an ordinary lot, with no fees, broker or note. It can be edited under Transactions. The date can't be in the future.
+- The column order is saved in the database as a setting (`/api/settings`). Moving a column keeps the table sorted by the same column.
 - A sale can only use lots bought on or before its date, and never more than a lot has left.
 - Long term means the sale date is later than the same day one year after the buy date. 10 March 2025 to 10 March 2026 is short term; to 11 March 2026 is long term.
 - Moving a holding takes its full history, including realized gains, to the new portfolio.

@@ -100,7 +100,7 @@ Every table has an `id`, `created_at` and `updated_at`. Sections own the tables 
 | `transaction` | holding, type (buy, sell), date, quantity, price, fees, broker, exchange rate on the date, source (form, CSV, reinvested), note | portfolio |
 | `lot_sale` | sell, buy, quantity | portfolio |
 | `split` | holding, date, new shares, old shares, source | portfolio |
-| `goal` | name, market, type (standard, income), reinvest, start date, investment amount, currency, yearly rate, target years, biweekly amount | goals |
+| `goal` | name, market, type (standard, income), reinvest, start date, target years | goals |
 | `goal_share` | goal, holding, date, quantity (plus or minus), reason (assigned, removed, sold, reinvested), transaction | goals |
 | `dividend` | holding, ex-date, pay date, amount per share, status (including suggested and ignored), estimated, source | income |
 | `dividend_part` | dividend, goal or none, quantity, gross amount, tax withheld, action (reinvest, cash), reinvested buy | income |
@@ -256,7 +256,7 @@ Sentence case, plain business English, no exclamation marks. Buttons say what th
 - About 24 holdings: US stocks, Indian stocks, ETFs in both markets, and dividend ETFs.
 - About 3 years of buys, some sales, one split, and dividends of both kinds.
 - 5 goals: one complete, one on track, one behind, one US income goal and one Indian goal.
-- Daily prices, exchange rates, news and audit entries. Sample stories are invented and labelled "Sample".
+- Daily prices (5 years, for the goal rates), exchange rates, news and audit entries. Sample stories are invented and labelled "Sample".
 - Dates are fixed, and screens show their "as of" date. When online, live data continues from there.
 
 Backups are saved as `backend/data/backups/investments-<date>-<time>.db`. The newest 10 are kept.

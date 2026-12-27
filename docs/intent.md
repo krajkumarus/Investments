@@ -46,14 +46,15 @@ This MVP is the foundation for a next phase about intraday calls based on ticker
 
 Goals are kept separate by market. Each goal is either a US goal or an Indian goal, chosen when it is created, and only holdings from that market can be assigned to it.
 
-- **US goals** have a target. I enter the investment amount and its currency, the yearly interest rate, the target years and the biweekly contribution when I create the goal. All can be edited later.
-- **Indian goals** have no investment amount or target. They have a name and the shares assigned to them, and the app tracks their value, gains and dividends.
+- **US goals** have a target. I enter the target years and start date, and choose the shares, when I create the goal. The years and start date can be edited later, and shares are assigned or removed on the goal's page.
+- **Indian goals** have no target. They have a name and the shares assigned to them, and the app tracks their value, gains and dividends.
 
 For US goals:
 
-- I invest biweekly until the investment amount is reached, then stop and move on to the next goal.
-- The target is what the planned contributions grow to at the interest rate by the end of the target years. Example: Mortgage Backup, 15 years at 14% a year.
-- Growth on each contribution uses simple interest during its first year and yearly compound interest after that.
+- The invested amount is what the goal's shares cost. I don't type it.
+- The yearly rate is worked out from the past returns of the goal's stocks, over up to 5 years. I don't type it either.
+- The target is what the invested amount grows to at that rate, from the start date to the end of the target years.
+- Growth uses simple interest during the first year and yearly compound interest after that.
 - The goal's chart compares its actual value with this target path, and says whether it is on track and how far ahead or behind.
 
 ### Dividends
@@ -99,7 +100,7 @@ Every table in the site has a search box, columns you can sort by clicking their
 - **Holding**: the main record. A stock or ETF, its exchange, currency and portfolio.
 - **Transaction**: a buy or sell, with its lots.
 - **Dividend**: the holding, dates, amount, currency, and whether it was reinvested or kept as cash.
-- **Goal**: name, market (US or India), type (standard or income), reinvest setting for income goals, and, for US goals, investment amount and currency, interest rate, target years and biweekly contribution. Also the shares assigned to it.
+- **Goal**: name, market (US or India), type (standard or income), reinvest setting for income goals, and, for US goals, start date and target years. Also the shares assigned to it.
 - **Portfolio**: name and its holdings. Cost basis is worked out from the lots.
 - **Audit**: something that happened and when. Type (portfolio, goal, holding), the holding it relates to, a description, and optionally a follow-up date and whether it's done.
 - **Currency**: the list of currencies, and saved exchange rates.

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Investment Tracker: final mockup</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<nav aria-label="Main"><strong>Investment Tracker</strong><div id="menu"></div></nav>
+<main>
+<header>
+<div><h1 id="title"></h1><p id="tagline" class="tagline">Your India and US investments, together.</p></div>
+<div class="tools"><div class="seg" id="currency" role="group" aria-label="Currency view"></div><span>$1 = ₹92.93, 24 Dec</span></div>
+</header>
+<p class="notice">Sample data. Your changes are saved in this browser only. <button data-act="reset">Reset sample data</button></p>
+<div id="view"></div>
+</main>
+<dialog id="dialog"></dialog>
+<div id="msg" role="status"></div>
+<script src="data.js"></script>
+<script src="ui.js"></script>
+<script src="dashboard.js"></script>
+<script src="portfolio.js"></script>
+<script src="pages.js"></script>
+<script>start()</script>
+</body>
+</html>
